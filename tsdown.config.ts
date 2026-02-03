@@ -19,6 +19,8 @@ export default defineConfig([
   },
   {
     entry: "src/plugin-sdk/index.ts",
+    outDir: "dist/plugin-sdk",
+    filename: "index",
     env,
     fixedExtension: false,
     platform: "node",
